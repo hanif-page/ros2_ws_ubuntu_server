@@ -1,0 +1,26 @@
+running egg_info
+writing ../../build/frequency_pipeline/frequency_pipeline.egg-info/PKG-INFO
+writing dependency_links to ../../build/frequency_pipeline/frequency_pipeline.egg-info/dependency_links.txt
+writing entry points to ../../build/frequency_pipeline/frequency_pipeline.egg-info/entry_points.txt
+writing requirements to ../../build/frequency_pipeline/frequency_pipeline.egg-info/requires.txt
+writing top-level names to ../../build/frequency_pipeline/frequency_pipeline.egg-info/top_level.txt
+reading manifest file '../../build/frequency_pipeline/frequency_pipeline.egg-info/SOURCES.txt'
+writing manifest file '../../build/frequency_pipeline/frequency_pipeline.egg-info/SOURCES.txt'
+running build
+running build_py
+copying frequency_pipeline/sensor_node.py -> /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline
+copying frequency_pipeline/analyzer_node.py -> /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline
+running install
+running install_lib
+copying /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline/sensor_node.py -> /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline
+copying /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline/analyzer_node.py -> /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline
+byte-compiling /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline/sensor_node.py to sensor_node.cpython-312.pyc
+byte-compiling /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline/analyzer_node.py to analyzer_node.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/frequency_pipeline/frequency_pipeline.egg-info to /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline-0.0.0-py3.12.egg-info
+running install_scripts
+Installing analyzer script to /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/frequency_pipeline
+Installing sensor script to /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/frequency_pipeline
+writing list of installed files to '/home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/install.log'

@@ -1,0 +1,54 @@
+[0.000000] (-) TimerEvent: {}
+[0.000454] (frequency_pipeline) JobQueued: {'identifier': 'frequency_pipeline', 'dependencies': OrderedDict()}
+[0.000480] (frequency_pipeline) JobStarted: {'identifier': 'frequency_pipeline'}
+[0.099923] (-) TimerEvent: {}
+[0.200363] (-) TimerEvent: {}
+[0.300763] (-) TimerEvent: {}
+[0.401125] (-) TimerEvent: {}
+[0.502004] (-) TimerEvent: {}
+[0.578287] (frequency_pipeline) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/frequency_pipeline', 'build', '--build-base', '/home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build', 'install', '--record', '/home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/hanif-ubuntu/ros2_ws/src/frequency_pipeline', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'hanif-ubuntu', 'SSH_CLIENT': '192.168.103.1 56868 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/home/hanif-ubuntu', 'OLDPWD': '/home/hanif-ubuntu/ros2_ws/src', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'LC_CTYPE': 'C.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'hanif-ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '3', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/hanif-ubuntu/ros2_ws/build/frequency_pipeline', 'SSH_CONNECTION': '192.168.103.1 56868 192.168.103.130 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1'}, 'shell': False}
+[0.602141] (-) TimerEvent: {}
+[0.702322] (-) TimerEvent: {}
+[0.729577] (frequency_pipeline) StdoutLine: {'line': b'running egg_info\n'}
+[0.729782] (frequency_pipeline) StdoutLine: {'line': b'creating ../../build/frequency_pipeline/frequency_pipeline.egg-info\n'}
+[0.734787] (frequency_pipeline) StdoutLine: {'line': b'writing ../../build/frequency_pipeline/frequency_pipeline.egg-info/PKG-INFO\n'}
+[0.734974] (frequency_pipeline) StdoutLine: {'line': b'writing dependency_links to ../../build/frequency_pipeline/frequency_pipeline.egg-info/dependency_links.txt\n'}
+[0.735037] (frequency_pipeline) StdoutLine: {'line': b'writing entry points to ../../build/frequency_pipeline/frequency_pipeline.egg-info/entry_points.txt\n'}
+[0.735101] (frequency_pipeline) StdoutLine: {'line': b'writing requirements to ../../build/frequency_pipeline/frequency_pipeline.egg-info/requires.txt\n'}
+[0.735381] (frequency_pipeline) StdoutLine: {'line': b'writing top-level names to ../../build/frequency_pipeline/frequency_pipeline.egg-info/top_level.txt\n'}
+[0.735452] (frequency_pipeline) StdoutLine: {'line': b"writing manifest file '../../build/frequency_pipeline/frequency_pipeline.egg-info/SOURCES.txt'\n"}
+[0.748306] (frequency_pipeline) StdoutLine: {'line': b"reading manifest file '../../build/frequency_pipeline/frequency_pipeline.egg-info/SOURCES.txt'\n"}
+[0.748624] (frequency_pipeline) StdoutLine: {'line': b"writing manifest file '../../build/frequency_pipeline/frequency_pipeline.egg-info/SOURCES.txt'\n"}
+[0.748742] (frequency_pipeline) StdoutLine: {'line': b'running build\n'}
+[0.748777] (frequency_pipeline) StdoutLine: {'line': b'running build_py\n'}
+[0.748827] (frequency_pipeline) StdoutLine: {'line': b'creating /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build\n'}
+[0.748946] (frequency_pipeline) StdoutLine: {'line': b'creating /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib\n'}
+[0.748985] (frequency_pipeline) StdoutLine: {'line': b'creating /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline\n'}
+[0.749019] (frequency_pipeline) StdoutLine: {'line': b'copying frequency_pipeline/__init__.py -> /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline\n'}
+[0.749093] (frequency_pipeline) StdoutLine: {'line': b'copying frequency_pipeline/sensor_node.py -> /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline\n'}
+[0.749141] (frequency_pipeline) StdoutLine: {'line': b'copying frequency_pipeline/analyzer_node.py -> /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline\n'}
+[0.749210] (frequency_pipeline) StdoutLine: {'line': b'running install\n'}
+[0.752332] (frequency_pipeline) StdoutLine: {'line': b'running install_lib\n'}
+[0.758728] (frequency_pipeline) StdoutLine: {'line': b'creating /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline\n'}
+[0.758836] (frequency_pipeline) StdoutLine: {'line': b'copying /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline/__init__.py -> /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline\n'}
+[0.758918] (frequency_pipeline) StdoutLine: {'line': b'copying /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline/sensor_node.py -> /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline\n'}
+[0.758975] (frequency_pipeline) StdoutLine: {'line': b'copying /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline/analyzer_node.py -> /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline\n'}
+[0.759206] (frequency_pipeline) StdoutLine: {'line': b'byte-compiling /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline/__init__.py to __init__.cpython-312.pyc\n'}
+[0.759330] (frequency_pipeline) StdoutLine: {'line': b'byte-compiling /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline/sensor_node.py to sensor_node.cpython-312.pyc\n'}
+[0.759581] (frequency_pipeline) StdoutLine: {'line': b'byte-compiling /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline/analyzer_node.py to analyzer_node.cpython-312.pyc\n'}
+[0.759895] (frequency_pipeline) StdoutLine: {'line': b'running install_data\n'}
+[0.759997] (frequency_pipeline) StdoutLine: {'line': b'creating /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/share/ament_index\n'}
+[0.760032] (frequency_pipeline) StdoutLine: {'line': b'creating /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/share/ament_index/resource_index\n'}
+[0.760059] (frequency_pipeline) StdoutLine: {'line': b'creating /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/share/ament_index/resource_index/packages\n'}
+[0.761289] (frequency_pipeline) StdoutLine: {'line': b'copying resource/frequency_pipeline -> /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/share/ament_index/resource_index/packages\n'}
+[0.761684] (frequency_pipeline) StdoutLine: {'line': b'copying package.xml -> /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/share/frequency_pipeline\n'}
+[0.761755] (frequency_pipeline) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.768786] (frequency_pipeline) StdoutLine: {'line': b'Copying ../../build/frequency_pipeline/frequency_pipeline.egg-info to /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline-0.0.0-py3.12.egg-info\n'}
+[0.769382] (frequency_pipeline) StdoutLine: {'line': b'running install_scripts\n'}
+[0.802444] (-) TimerEvent: {}
+[0.822295] (frequency_pipeline) StdoutLine: {'line': b'Installing analyzer script to /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/frequency_pipeline\n'}
+[0.822385] (frequency_pipeline) StdoutLine: {'line': b'Installing sensor script to /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/frequency_pipeline\n'}
+[0.822545] (frequency_pipeline) StdoutLine: {'line': b"writing list of installed files to '/home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/install.log'\n"}
+[0.835569] (frequency_pipeline) CommandEnded: {'returncode': 0}
+[0.840042] (frequency_pipeline) JobEnded: {'identifier': 'frequency_pipeline', 'rc': 0}
+[0.840434] (-) EventReactorShutdown: {}

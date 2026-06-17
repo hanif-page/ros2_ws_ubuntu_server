@@ -1,0 +1,3 @@
+[console_scripts]
+analyzer = frequency_pipeline.analyzer_node:main
+sensor = frequency_pipeline.sensor_node:main

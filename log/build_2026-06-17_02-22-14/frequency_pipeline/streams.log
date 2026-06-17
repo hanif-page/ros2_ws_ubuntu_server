@@ -1,0 +1,28 @@
+[0.472s] Invoking command in '/home/hanif-ubuntu/ros2_ws/src/frequency_pipeline': PYTHONPATH=/home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/frequency_pipeline build --build-base /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build install --record /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/install.log --single-version-externally-managed install_data
+[0.628s] running egg_info
+[0.633s] writing ../../build/frequency_pipeline/frequency_pipeline.egg-info/PKG-INFO
+[0.633s] writing dependency_links to ../../build/frequency_pipeline/frequency_pipeline.egg-info/dependency_links.txt
+[0.633s] writing entry points to ../../build/frequency_pipeline/frequency_pipeline.egg-info/entry_points.txt
+[0.634s] writing requirements to ../../build/frequency_pipeline/frequency_pipeline.egg-info/requires.txt
+[0.634s] writing top-level names to ../../build/frequency_pipeline/frequency_pipeline.egg-info/top_level.txt
+[0.646s] reading manifest file '../../build/frequency_pipeline/frequency_pipeline.egg-info/SOURCES.txt'
+[0.647s] writing manifest file '../../build/frequency_pipeline/frequency_pipeline.egg-info/SOURCES.txt'
+[0.647s] running build
+[0.647s] running build_py
+[0.647s] copying frequency_pipeline/sensor_node.py -> /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline
+[0.647s] copying frequency_pipeline/analyzer_node.py -> /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline
+[0.647s] running install
+[0.650s] running install_lib
+[0.657s] copying /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline/sensor_node.py -> /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline
+[0.657s] copying /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build/lib/frequency_pipeline/analyzer_node.py -> /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline
+[0.657s] byte-compiling /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline/sensor_node.py to sensor_node.cpython-312.pyc
+[0.657s] byte-compiling /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline/analyzer_node.py to analyzer_node.cpython-312.pyc
+[0.658s] running install_data
+[0.658s] running install_egg_info
+[0.665s] removing '/home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline-0.0.0-py3.12.egg-info' (and everything under it)
+[0.665s] Copying ../../build/frequency_pipeline/frequency_pipeline.egg-info to /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages/frequency_pipeline-0.0.0-py3.12.egg-info
+[0.666s] running install_scripts
+[0.721s] Installing analyzer script to /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/frequency_pipeline
+[0.721s] Installing sensor script to /home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/frequency_pipeline
+[0.721s] writing list of installed files to '/home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/install.log'
+[0.734s] Invoked command in '/home/hanif-ubuntu/ros2_ws/src/frequency_pipeline' returned '0': PYTHONPATH=/home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hanif-ubuntu/ros2_ws/install/frequency_pipeline/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/frequency_pipeline build --build-base /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/build install --record /home/hanif-ubuntu/ros2_ws/build/frequency_pipeline/install.log --single-version-externally-managed install_data
